@@ -1,6 +1,6 @@
-- Yucai Hong, Lifeng Xing, Zhongheng Zhang; *Department of Emergency medicine, Sir Run Run Shaw Hospital, Zhejiang University School of Medicine*;
-- Bin Sun; *Department of emergency medicine, Binzhou Medical University Hospital*;
--	Senjun Jin; *Department of Emergency, Zhejiang Provincial People’s Hospital, People’s Hospital of Hangzhou Medical College*; 
+- **Yucai Hong**, **Lifeng Xing**, **Zhongheng Zhang**; *Department of Emergency medicine, Sir Run Run Shaw Hospital, Zhejiang University School of Medicine*;
+- **Bin Sun**; *Department of emergency medicine, Binzhou Medical University Hospital*;
+-	**Senjun Jin**; *Department of Emergency, Zhejiang Provincial People’s Hospital, People’s Hospital of Hangzhou Medical College*; 
 -	Huiheng Liu, Yujing Sun; *Emergency Department, Zhongshan Hospital of Xiamen University, Xiamen, Fujian, People’s Republic of China*;
 -	Hongying Ni, Kun Chen; *Department of Critical Care Medicine, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*; 
 -	Lin Chen, Minfeng Tong; *Department of neurosurgery, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*
