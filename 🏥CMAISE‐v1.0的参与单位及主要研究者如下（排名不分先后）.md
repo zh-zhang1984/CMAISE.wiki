@@ -20,8 +20,8 @@
 -	Junru Dai, Shaojun Zheng; *Longyou People’s hospital, Longyou, Zhejiang*;
 -	Jian Gao, Decong Wang; *Department of Critical Medicine, Pi County Peoples Hospital, Chengdu, China*;
 -	Huilin Jiang, Yanling Li *Emergency Department, The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou, People's Republic of China*;
--	Decong Wang; *Department of Critical Medicine, Pi County Peoples Hospital, Chengdu, People's Republic of China);
--	Pengfei Shui; *Department of Emergency, People's Hospital of Anji, Anji County, Zhejiang, People's Republic of China);
+-	Decong Wang; *Department of Critical Medicine, Pi County Peoples Hospital, Chengdu, People's Republic of China*;
+-	Pengfei Shui; *Department of Emergency, People's Hospital of Anji, Anji County, Zhejiang, People's Republic of China*;
 -	Junxia Hou; *Department of critical care medicine, Xian Changan District Hospital, Xi'an, China*;
 -	Yan Teng; *Department of critical care medicine, the first affiliated hospital of Xi'an Jiaotong University, Xi'an China*;
 -	Ping Xu, Zhitao Zhong, Lingxia Cheng; *Emergency Department, Zigong Fourth People's Hospital, Zigong, Sichuan, China*;
