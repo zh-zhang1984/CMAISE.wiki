@@ -1,14 +1,14 @@
 - **Yucai Hong**, **Lifeng Xing**, **Zhongheng Zhang**; *Department of Emergency medicine, Sir Run Run Shaw Hospital, Zhejiang University School of Medicine*;
 - **Bin Sun**; *Department of emergency medicine, Binzhou Medical University Hospital*;
 -	**Senjun Jin**; *Department of Emergency, Zhejiang Provincial People’s Hospital, People’s Hospital of Hangzhou Medical College*; 
--	Huiheng Liu, Yujing Sun; *Emergency Department, Zhongshan Hospital of Xiamen University, Xiamen, Fujian, People’s Republic of China*;
--	Hongying Ni, Kun Chen; *Department of Critical Care Medicine, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*; 
--	Lin Chen, Minfeng Tong; *Department of neurosurgery, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*
--	Jian Sun; *Department of Critical Care Medicine, Lishui Center Hospital*; 
--	Yi Yang; *Department of Emergency Medicine, The Second Hospital of Jiaxing*; 
--	Xiaohong Jin; *Department of Emergency Medicine, The Affiliated Wenling Hospital of Wenzhou Medical University*; 
--	Min Yang (The 2nd Department of Intensive Care Unit, the Second Affiliated Hospital of Anhui Medical University); 
--	Chunmei Gui, Yingpu Yuan; *Department of Critical Care Medicine, The First People’s Hospital of Changde City*; 
+-	**Huiheng Liu**, **Yujing Sun**; *Emergency Department, Zhongshan Hospital of Xiamen University, Xiamen, Fujian, People’s Republic of China*;
+-	**Hongying Ni**, **Kun Chen**; *Department of Critical Care Medicine, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*; 
+-	**Lin Chen**, Minfeng Tong; *Department of neurosurgery, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*
+-	**Jian Sun**; *Department of Critical Care Medicine, Lishui Center Hospital*; 
+-	**Yi Yang**; *Department of Emergency Medicine, The Second Hospital of Jiaxing*; 
+-	**Xiaohong Jin**; *Department of Emergency Medicine, The Affiliated Wenling Hospital of Wenzhou Medical University*; 
+-	**Min Yang**; *The 2nd Department of Intensive Care Unit, the Second Affiliated Hospital of Anhui Medical University*; 
+-	**Chunmei Gui**, **Yingpu Yuan**; *Department of Critical Care Medicine, The First People’s Hospital of Changde City*; 
 -	Guangtao Dong; *Department of Emergency Medicine, the First Affiliated Hospital of Harbin Medical University*; 
 -	Weizhong Zeng, Jing Zeng; *Department of critical care medicine, Zhuzhou central hospital*; 
 -	Guoxin Hu, Lujun Qiao; *Emergency Department, Shengli Oilfield Central Hospital*; 
