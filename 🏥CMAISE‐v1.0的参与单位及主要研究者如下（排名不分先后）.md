@@ -27,6 +27,9 @@
 -	**Yan Teng**; *Department of critical care medicine, the first affiliated hospital of Xi'an Jiaotong University, Xi'an China*;
 -	**Ping Xu**, **Zhitao Zhong**, **Lingxia Cheng**; *Emergency Department, Zigong Fourth People's Hospital, Zigong, Sichuan, China*;
 -	**Binshu wang**; *Department of Pathology, The Second Affiliated Hospital of Hainan Medical University, Haikou*;
+- **Shaojiang Zheng**; *Engineering Research Center for Hainan Biological Sample Resources of Major Diseases, Hainan Cancer Medical Center of The First Affiliated Hospital, Key Laboratory of Tropical Cardiovascular Diseases Research of Hainan Province*. 
+- **Shaowen Cheng**; *Department of Wound Repair, Key Laboratory of Emergency and Trauma of Ministry of Education, The First Affiliated Hospital of Hainan Medical University, Haikou 570102, China* 
+- **Lina Xian**; *Department of Intensive Care Unit, The First Affiliated Hospital of Hainan Medical University, Haikou, 570102, China*
 -	**Pan Pan**; *College of Pulmonary & Critical Care Medicine, 8th Medical Center, Chinese PLA General Hospital, Beijing, China*
 -	**Xuandong Jiang**, **Weimin Zhang**; *Intensive Care Unit, Dongyang Hospital of Wenzhou Medical University, Jinhua, Zhejiang, China*
 -	**Zhanwei Ruan**, Jie Chen; *Department of Emergency, Third Affiliated Hospital, Wenzhou Medical University, Wenzhou China*
