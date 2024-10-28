@@ -8,7 +8,7 @@
 
 
 # 步骤二、伦理审批
-获取伦理审批所需[资料](链接: https://pan.baidu.com/s/1bdKHaLrBP4TCr_1PvfusPw?pwd=pqq1)（包括知情同意书、研究方案、CRF表格（过伦理用，实际填写用[在线EDC系统](http://125.122.37.31:9034/shaw-hospital/#/login)收集临床数据）、SF-36量表、主中心伦理批件等）；获得`伦理批件`后发回邮箱：zh_zhang1984@zju.edu.cn
+各个参与单位获取伦理审批所需[资料](https://pan.baidu.com/s/1bdKHaLrBP4TCr_1PvfusPw?pwd=pqq1)（包括知情同意书、研究方案、CRF表格（过伦理用，实际填写用[在线EDC系统](http://125.122.37.31:9034/shaw-hospital/#/login)收集临床数据）、SF-36量表、主中心伦理批件等）；获得`伦理批件`后发回邮箱：zh_zhang1984@zju.edu.cn
 # 步骤三、纳入患者
 ## 纳入标准：
 入ICU符合脓毒症诊断标准（Sepsis-3.0）：`确认或怀疑感染`+`SOFA急性升高2分`
