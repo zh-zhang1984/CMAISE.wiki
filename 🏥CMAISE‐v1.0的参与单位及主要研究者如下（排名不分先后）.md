@@ -12,7 +12,7 @@
 - **Senjun Jin**; *Department of Emergency, Zhejiang Provincial People’s Hospital, People’s Hospital of Hangzhou Medical College*; 
 - **Huiheng Liu**, **Yujing Sun**; *Emergency Department, Zhongshan Hospital of Xiamen University, Xiamen, Fujian, People’s Republic of China*;
 -	**Hongying Ni**, **Kun Chen**; *Department of Critical Care Medicine, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*; 
--	**Lin Chen**, Minfeng Tong; *Department of neurosurgery, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*
+-	**Lin Chen**, **Minfeng Tong**; *Department of neurosurgery, Affiliated Jinhua Hospital, Zhejiang University School of Medicine*
 -	**Jian Sun**; *Department of Critical Care Medicine, Lishui Center Hospital*; 
 -	**Yi Yang**; *Department of Emergency Medicine, The Second Hospital of Jiaxing*; 
 -	**Xiaohong Jin**; *Department of Emergency Medicine, The Affiliated Wenling Hospital of Wenzhou Medical University*; 
