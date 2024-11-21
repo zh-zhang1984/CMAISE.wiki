@@ -40,5 +40,5 @@
 - **Lina Xian**; *Department of Intensive Care Unit, The First Affiliated Hospital of Hainan Medical University, Haikou, 570102, China*
 -	**Pan Pan**; *College of Pulmonary & Critical Care Medicine, 8th Medical Center, Chinese PLA General Hospital, Beijing, China*
 -	**Xuandong Jiang**, **Weimin Zhang**; *Intensive Care Unit, Dongyang Hospital of Wenzhou Medical University, Jinhua, Zhejiang, China*
--	**Zhanwei Ruan**, Jie Chen; *Department of Emergency, Third Affiliated Hospital, Wenzhou Medical University, Wenzhou China*
+-	**Zhanwei Ruan**, **Jie Chen**; *Department of Emergency, Third Affiliated Hospital, Wenzhou Medical University, Wenzhou China*
 -	**Ping Rao**; *Emergency Department ,The First Affiliated Hospital of Hainan Medical University*
