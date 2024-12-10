@@ -1,4 +1,3 @@
-- **Guodong Chen**; **He Wang**; **Shan Zhang**; **Jie Zhao**; **Yingying Xu**; **Jie Li**; **Weili Chen**. *Department of Critical Care Medicine，The First Affiliated Hospital of Ningbo University, NingBo, China*
 - **Yinghe Xu**; **Yongpo Jiang**. *Department of Critical Care Medicine，Taizhou Hospital of Zhejiang Province affiliated to Wenzhou Medical University, No.150, XiMen Street, Taizhou, China*
 - **Yuhong Jin**; **Bingyang Liu**, *Department of Critical Care Medicine, Ningbo Medical Center Lihuili Hospital Ningbo, Zhejiang, The People's Republic of China.*
 -	**Yuetian Yu**; **Lihui Wang**, *Department of Critical Care Medicine, Ren Ji Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China*
