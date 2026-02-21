@@ -1,5 +1,5 @@
 Welcome to the CMAISE wiki!
-<img width="1447" alt="CMAISElogo" src="https://github.com/zh-zhang1984/CMAISE/assets/22423040/90f29365-50af-4994-be32-57e664dc10b5">
+<img width="1567" height="1113" alt="CMAISElogo" src="https://github.com/user-attachments/assets/c3964803-4ea8-44f1-ade1-d443e387d5a6" />
 # CMAISE (Chinese Multi-omics Advances In SEpsis)
 
 中国多组学脓毒症进展研究（Chinese Multi-omics Advances In Sepsis，简称CMAISE）
