@@ -1,4 +1,4 @@
-<img width="310" height="210" alt="CMAISElogo" src="https://github.com/user-attachments/assets/c3964803-4ea8-44f1-ade1-d443e387d5a6" />
+<img width="290" height="210" alt="CMAISElogo" src="https://github.com/user-attachments/assets/c3964803-4ea8-44f1-ade1-d443e387d5a6" />
 
 # 中国多组学脓毒症进展研究（Chinese Multi-omics Advances In Sepsis，简称CMAISE）
 
