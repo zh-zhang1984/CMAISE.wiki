@@ -2,8 +2,8 @@
 
 # CMAISE · 中国多组学脓毒症进展研究
 
-&gt; **Chinese Multi-omics Advances In Sepsis** — 亚洲规模最大的脓毒症多组学多中心队列，
-&gt; 由浙江大学医学院附属邵逸夫医院于 2020 年发起，致力于从"一刀切"走向脓毒症精准诊疗。
+> **Chinese Multi-omics Advances In Sepsis** — 亚洲规模最大的脓毒症多组学多中心队列，
+> 由浙江大学医学院附属邵逸夫医院于 2020 年发起，致力于从"一刀切"走向脓毒症精准诊疗。
 
 [![NGDC](https://img.shields.io/badge/NGDC-PRJCA006118-1F4E79)](https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA006118)
 [![Dataset](https://img.shields.io/badge/Dataset-v1.5-3E8E8E)]()
@@ -29,7 +29,7 @@
 - **GD-SI 研究框架**：从"生物学分型"迈向"治疗反应分型"
 - **开放共享**：遵循 FAIR 原则，核心数据集经 NGDC 公开（PRJCA006118）
 
-&gt; 📖 **[→ 阅读完整项目背景与研究设计](🧬-项目概况)**
+> 📖 **[→ 阅读完整项目背景与研究设计](🧬-项目概况)**
 
 ---
 
@@ -43,7 +43,7 @@
 | **CMAISE-JinhuaNICU** | 神经外科 ICU 电子病历 | n≈9000 | 数据链接 |
 | **ZhejiangEICU / ChestCTsepsis / ZiGong 系列** | 专题队列 | 详见数据页 | 数据链接 |
 
-&gt; 💼 **[→ 完整数据目录与 accession 编号](💼-我们的数据资源)**
+> 💼 **[→ 完整数据目录与 accession 编号](💼-我们的数据资源)**
 
 ---
 
