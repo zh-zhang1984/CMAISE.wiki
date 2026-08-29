@@ -1,4 +1,4 @@
-<img width="2048" height="1152" alt="cmaise_hero_banner" src="https://github.com/user-attachments/assets/7624810e-6d92-44e3-a87c-aadea7e1ab12" />
+![CMAISE Hero Banner](https://github.com/user-attachments/assets/7624810e-6d92-44e3-a87c-aadea7e1ab12)
 
 # CMAISE · 中国多组学脓毒症进展研究
 
