@@ -37,11 +37,11 @@
 
 | 数据集 | 内容 | 规模 | 数据入口 |
 |---|---|---|---|
-| **CMAISE-v1.5** | 转录组 / 蛋白组 / 代谢组 / 单细胞 / EHR | 43 中心 · n=1327 | [PRJCA006118 · OMIX011182](https://ngdc.cncb.ac.cn/) |
-| **CMAISE-v1.0** | 转录组 + DIA 蛋白组 + 单细胞 | 35 中心 | HRA002335 等 |
-| **CMAISE-COVID19** | 临床 + 胸部 CT + OLINK 蛋白组 | n≈2000 | 数据链接 |
-| **CMAISE-JinhuaNICU** | 神经外科 ICU 电子病历 | n≈9000 | 数据链接 |
-| **ZhejiangEICU / ChestCTsepsis / ZiGong 系列** | 专题队列 | 详见数据页 | 数据链接 |
+| **CMAISE-v1.5** | 转录组 / 蛋白组 / 代谢组 / 单细胞 / EHR | 43 中心 · n=1327 | 
+| **CMAISE-v1.0** | 转录组 + DIA 蛋白组 + 单细胞 | 35 中心 | 
+| **CMAISE-COVID19** | 临床 + 胸部 CT + OLINK 蛋白组 | n≈2000 | 
+| **CMAISE-JinhuaNICU** | 神经外科 ICU 电子病历 | n≈9000 | 
+| **ZhejiangEICU / ChestCTsepsis / ZiGong 系列** | 专题队列 | 详见数据页 |
 
 > 💼 **[→ 完整数据目录与 accession 编号](💼-我们的数据资源)**
 
