@@ -54,7 +54,7 @@
 3. **脓毒症 AKI 轨迹预测** — 基因签名预测急性肾损伤演变轨迹（*Critical Care*, 2022, [doi:10.1186/s13054-022-04234-3](https://doi.org/10.1186/s13054-022-04234-3)）
 4. **中性粒细胞异质性** — 单细胞组学 + "疾病轴"理论重新定义脓毒症免疫演进（*iScience*, 2022, [doi:10.1016/j.isci.2022.105301](https://doi.org/10.1016/j.isci.2022.105301)）
 
-&gt; 📚 **[→ 全部已出版文献（按年份）](📚已出版文献)**
+> 📚 **[→ 全部已出版文献（按年份）](📚已出版文献)**
 
 ---
 
@@ -75,8 +75,8 @@
 
 ## 📖 如何引用
 
-&gt; 使用 CMAISE 数据发表成果时，请引用对应版本的代表性文献（v1.5 → Nat Commun 2025；v1.0 → Nat Commun 2024），并在致谢中注明 "CMAISE Consortium"。
+> 使用 CMAISE 数据发表成果时，请引用对应版本的代表性文献（v1.5 → Nat Commun 2025；v1.0 → Nat Commun 2024），并在致谢中注明 "CMAISE Consortium"。
 
 ---
 
-&lt;sub&gt;© CMAISE Consortium · 浙江大学医学院附属邵逸夫医院 · Licensed under CC BY 4.0（建议明确数据/文档许可）&lt;/sub&gt;
+<sub>© CMAISE Consortium · 浙江大学医学院附属邵逸夫医院 · Licensed under CC BY 4.0（建议明确数据/文档许可）</sub>
